@@ -1,1 +1,21 @@
-k
+|SL NO|	QUESTIONS|ANSWERS|
+|1|	Hello, Good Morning sir,how can i help you ? what are you guys looking for ?|
+|2|	okat sir, So what kind of pet you guys have looking for ?|
+|3|	okay, what should be the size of the machine ? large or small ?|
+|4|	Should it be portable ?|
+|5|	Which colour of machine would you prefer ?|
+|6|	What should be the capacity of the container ?|
+|7|	Would you like to have sound effects ?|
+|8|	Will clean the vessels for yourself ? or would you want machine to clean it ?|
+|9|	Does the machine come with a warranty ?|
+|10|	Is the machine with wire or wireless?|
+|11|	What is the app we should use if we have wireless machine ?|
+|12|	What is the weight of the machine ?|
+|13|	What are the other feactures that you have in your machine.?|
+|14|	Is the device is automatic or semi-automatic ?|
+|15|	What is your budget ?|
+|16|	how is the battery life of your machine ?|
+|17|	Do you prefer the machine with 1 outlet or 2 ?|
+|18|	Is the machine user friendly ?|
+|19|	When do you want the machine to be ready ?|
+|20|	we will satisfy your needs please keep hope on us. Thank you sir.|
