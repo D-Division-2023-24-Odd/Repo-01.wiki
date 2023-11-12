@@ -1,24 +1,23 @@
-|SL NO|	QUESTIONS|ANSWERS|
-|1|	Hello, Good Morning sir,how can i help you ? what are you guys looking for ?|Very Good morning Sir ,We wanted a pet feeding machine for our pet.|
-|2|	okat sir, So what kind of pet you guys have looking for ?|We have a Persian cat. and we have a dog.|
-|3|	okay, what should be the size of the machine ? large or small ?|The size of the machine should be 3ft*3ft*ft.|
-|4|	Should it be portable ?|Yeah that must be portable.|
-|5|	Which colour of machine would you prefer ?|it must be black in colour.|
-|6|	What should be the capacity of the container ?|1 KG for food and one and half litre for water.|
-|7|	Would you like to have sound effects ?|Yes sir, we need it.|
-|8|	Will clean the vessels for yourself ? or would you want machine to clean it ?|No sir, please add the machine to clean .|
-|9|	Does the machine come with a warranty ?|Yes sir it comes with 1 year warranty.|
-|10|	Is the machine with wire or wireless?|sir, we have both the options.|
-|11|	What is the app we should use if we have wireless machine ?|There is a app which we have created for that we can download it.|
-|12|	What is the weight of the machine ?|it ranges from 2KG to 5KG based upon the model.|
-|13|	What are the other feactures that you have in your machine.?|It has beeping system, identification of food, it also identify timer.|
-|14|	Is the device is automatic or semi-automatic ?|We have both kind of machine.|
-|15|	What is your budget ?|it ranges from 4000-6000 rupees.|
-|16|	how is the battery life of your machine ?|The battery backup is 6 hours.|
-|17|	Do you prefer the machine with 1 outlet or 2 ?|We have both types of machine.|
-|18|	Is the machine user friendly ?|yes sir .|
-|19|	When do you want the machine to be ready ?|Around 4-5 months.|
-|20|	we will satisfy your needs please keep hope on us. Thank you sir.|Your welcome sir.|
+|SL NO|	QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
+|1|	Hello sir,what are looking for?|hi Sir ,A feeding machine for our pet.|
+|2|	okay sir,So what kind of pet you have?|we have a dog.|
+|3|	okay, what size do you like?|The size should be 3ft*3ft*ft.|
+|4|	We Want portability?|Yeah.|
+|5|	Which colour you prefer?|Black.|
+|6|	Capacity of the container ?|1 KG for food and half liter for water.|
+|7|     Any sound effects ?|Yeah sure.|
+|8|	Want Automatic cleaning system or not?|No, please add the machine to clean.|
+|9|	warranty ?|Yes at least 1 year.|
+|10|	Want the machine to be wire or wireless?|Both if possible.|
+|11|	What app do you if wireless is possible?|Any.|  
+|12|	Weight of the machine?|2-3 kgs.|
+|13|	Any other features.?|Beeping system, identification of food, timer.|
+|14|	Automatic or semi-automatic ?|Semi-automatic.|
+|15|	What is your budget?|4000-6000Rs.|
+|16|	Battery life of your machine?|The battery backup is 6 hours.|
+|17|	Do you prefer the machine with 1 outlet or 2?|Any.|
+|18|	Is the machine user friendly ?|yes.|
+|19|	When do you want the machine to be ready?|Around 4-5 months.|
 
 
 
