@@ -20,6 +20,16 @@
 |19|	When do you want the machine to be ready?|Around 4-5 months.|
 
 
+			
+			
+*PROBLEM DEFINITION*			
+			
+			
+Design a pet feeding bot which should be a medium size i.e 3ft*3ft*3ft. It should be portable. Colour of the machine should be black in colour. It must have the container of capacity of 1KG pet food and must have half litre water capacity. It should have beeping system. It must clean itself automatically if the food is out of the container etc. Warrenty of the machine should be 1 year. Machine must be with wire connecting through the switch. The weight of the machine should be around 3 -5 KG. It must contain beeping system, and the machine should identify the food and it must display timmer. Cost of the machine must ranges from 4000-6000 rupees. It must have the battery back-up of 6 hours. It must have two outlets, one for food and another one for water. Machine should be user-friendly. It would be a constraint. So it will be delievered within 3-4 months after your booking. Thank youuuu.			
+			
+			
+			
+			
 
 
 
