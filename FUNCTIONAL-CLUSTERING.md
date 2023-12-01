@@ -3,9 +3,6 @@
 
 
 ### Activity 2.2 
-
-***
-Sl.NO
-***
+|Sl.No|
 
 
