@@ -4,13 +4,13 @@
 
 ### Activity 2.2 : Subsystem List.
 
- -Sl.No-      -Subsystem List-
-   -1-          -Feeding unit-
-   -2-          -Software unit-
-   -3-          -Food Storing- 
-                 -unit-
-   -4-          -Indication-
-                -unit-
+ |Sl.No|       |Subsystem List|
+   |1|          | Feeding unit|
+   |2|          |Software unit|
+   |3|          |Food Storing| 
+                 |unit|
+   |4|          |Indication|
+                |unit|
 
 
 
