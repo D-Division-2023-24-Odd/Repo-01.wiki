@@ -4,7 +4,7 @@
 
 ### Activity 2.2 : Subsystem List.
 
-1. dddg
-yiy;
+
+
 
 
