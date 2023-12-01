@@ -6,8 +6,18 @@
 
  
 ***
-|Sl.No|       |Subsystem List|
-   |1|          | Feeding unit|
+|Sl.No|
+***
+       
+***
+|Subsystem List|
+***
+
+   
+***
+|1| 
+***
+         | Feeding unit|
    |2|          |Software unit|
    |3|          |Food Storing| 
                  |unit|
