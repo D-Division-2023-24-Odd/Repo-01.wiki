@@ -1,4 +1,4 @@
-### Task 1.ASSIHN WEIGHTS TO THE OBJECTIVES
+### Task 1.ASSIGN WEIGHTS TO THE OBJECTIVES.
 | Objectives | Weights |
 | ---------- | ------- |
 | Safety | 9 |
