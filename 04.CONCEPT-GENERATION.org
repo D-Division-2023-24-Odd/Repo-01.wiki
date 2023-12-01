@@ -1,0 +1,12 @@
+|TEAM 01|                                  |ACTIVITY -1|
+|| FUNCTIONS FROM USERS PERSPECTIVE        |FUNCTIONS FROM DESIGNERS PERSPECTIVES.|
+ |       |It should feed the pet.          |It is portable.|
+ |       |                                 |It is semi-automatic and Automatic.|
+ |       |                                 |It has a beeping system.|
+ |       |                                 |It has a wireless system.|
+ |       |                                 |Machine will be user friendly.|
+ |       |                                 |It has a sensor to identify the food.|
+ |       |                                 |The meal should be scheduled.
+ |       |                                 |It should have a backup power.|
+   
+
