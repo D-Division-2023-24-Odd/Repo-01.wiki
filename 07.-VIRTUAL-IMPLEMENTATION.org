@@ -14,7 +14,7 @@ SUBSYSTEM 2: SOFTWARE UNIT
 |STEP 2| Sound gives sound effect|
 |STEP 3| Should fill the container|
 |STEP 4| Should stop after sometime|
-|STEP 5| Stop|
+|STEP 5| Stop|  
 
 SUBSYSTEM 3: FOOD STORAGE UNIT 
 
@@ -30,3 +30,20 @@ SUBSYSTEM 4: INDICATION UNIT
 |STEP 2| Fill required amount|
 |STEP 3| Water|
 |STEP 4| Stop| 
+
+TOTAL 
+
+|STEPS| MECHANISMS|
+|STEP 1| Start|
+|STEP 2| Open the lid|
+|STEP 3| Sense the pet|
+|STEP 4| Let the pet consume food|
+|STEP 5| Sound gives sound effect|
+|STEP 6| Should fill the container|
+|STEP 7| Should stop after sometime|
+|STEP 8|  On / Off button|
+|STEP 9| Notify the amount consumed|
+|STEP 10| Sound effects|
+|STEP 11| Fill required amount|
+|STEP 12| Water|
+|STEP 13| Stop| 
