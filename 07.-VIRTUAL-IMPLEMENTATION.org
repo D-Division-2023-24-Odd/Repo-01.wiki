@@ -26,6 +26,7 @@ TOTAL
 
 
 *6.3 FLOW CHART* 
+
 SUBSYSTEM 1: FEEDING UNIT 
 
 |STEPS|MECHANISMS|
@@ -37,6 +38,7 @@ SUBSYSTEM 1: FEEDING UNIT
 
 SUBSYSTEM 2: SOFTWARE UNIT 
 
+|STEPS| MECHANISMS|
 |STEP 1| Start
 |STEP 2| Sound gives sound effect|
 |STEP 3| Should fill the container|
@@ -45,6 +47,7 @@ SUBSYSTEM 2: SOFTWARE UNIT
 
 SUBSYSTEM 3: FOOD STORAGE UNIT 
 
+|STEPS| MECHANISMS|
 |STEP 1| Start|
 |STEP 2| On / Off button|
 |STEP 3| Notify the amount consumed|
@@ -53,6 +56,7 @@ SUBSYSTEM 3: FOOD STORAGE UNIT
 
 SUBSYSTEM 4: INDICATION UNIT 
 
+|STEPS| MECHANISMS|
 |STEP 1| Start|
 |STEP 2| Fill required amount|
 |STEP 3| Water|
