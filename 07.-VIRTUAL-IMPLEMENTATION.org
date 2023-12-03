@@ -78,3 +78,60 @@ TOTAL
 |STEP 11| Fill required amount|
 |STEP 12| Water|
 |STEP 13| Stop| 
+
+
+3D MODEL PARTS
+
+
+1.FOOD CONTAINER
+![Screenshot 2023-12-03 202031](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146750184/556c7d05-c150-4915-838a-4bd31bc68dd3)
+
+
+
+2.CAP
+![Screenshot 2023-12-03 201310](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146750184/997dabfe-023f-4306-a4c3-33fd794b3ef6)
+
+
+
+3.SUPPORT FOR BOT
+![Screenshot 2023-12-03 201759](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146750184/72cac767-18be-4d66-bb61-a7b7202e55f5)
+
+
+4.FOOD ALLOWER
+![Screenshot 2023-12-03 202210](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146750184/d14cde55-9428-478f-b44b-dbe209247315)
+
+
+
+5.FOOD OUTLETS
+![Screenshot 2023-12-03 202339](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146750184/d48f9874-5927-4fc9-8877-078702249a46)
+
+
+
+6.FOOD BOWL
+![Screenshot 2023-12-03 202616](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146750184/88f8b0b2-92ba-45ca-bec3-26aacedf6998)
+
+
+
+
+
+7.BRACKETS FOR SUPPORT
+![Screenshot 2023-12-03 202446](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146750184/2abdc34c-e77b-4cce-89eb-7f7ca7fb88f9)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
