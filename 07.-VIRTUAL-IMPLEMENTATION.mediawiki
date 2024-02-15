@@ -7,7 +7,8 @@ SUBSYSTEM 1: Feeding Unit
 
 
 SUBSYSTEM 2: Software Unit 
-![image](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146410174/ba9d6b33-99da-470f-9adb-ae93adc99562)
+![Screenshot 2024-02-15 233025](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146367050/1346373b-325e-45ef-849b-8c078d3bab86)
+
 
 
 SUBSYSTEM 3: Food storage Unit
