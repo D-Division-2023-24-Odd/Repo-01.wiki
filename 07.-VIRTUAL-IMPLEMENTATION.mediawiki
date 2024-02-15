@@ -3,20 +3,24 @@
 *6.1 CIRCUIT DIAGRAM*
 
 SUBSYSTEM 1: Feeding Unit 
+
 ![Screenshot 2023-12-01 093403](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146410174/5b43ac27-f57b-49e4-8b1c-2f47e75d7494)
 
 
 SUBSYSTEM 2: Software Unit 
+
 ![Screenshot 2024-02-15 233025](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146367050/1346373b-325e-45ef-849b-8c078d3bab86)
 
 
 
 SUBSYSTEM 3: Food storage Unit
+
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146410174/cf661f6d-d6e9-4c71-bb2c-00506fe1131f)
 
 
 
 SUBSYSTEM 4: Indication Unit
+
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-01/assets/146410174/a7573204-bbe6-4c2a-9b1a-1a1d075815d4)
 
 
