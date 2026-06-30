@@ -5,10 +5,10 @@
  |   01    |It should feed the pet.        |It is portable.|
  |   02    |It should be easily washable.  |It is semi-automatic and Automatic.|
  |   03    |It should even feed water      |It has a beeping system.|
- |   04    |                               |It has a wireless system.
- |   05    |                               |Machine will be user friendly.
- |   06    |                               |It has a sensor to identify the food.
- |   07    |                               |The meal should be scheduled.
+ |   04    |                               |It has a wireless system.|
+ |   05    |                               |Machine will be user friendly.|
+ |   06    |                               |It has a sensor to identify the food.|
+ |   07    |                               |The meal should be scheduled.|
  |   08    |                               |It should have a backup power.|
    
  
