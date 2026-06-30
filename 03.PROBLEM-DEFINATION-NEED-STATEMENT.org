@@ -1,4 +1,4 @@
-|SL NO|	QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
+|SL NO|	QUESTIONS|ANSWERS|
 |1|	Hello sir,what are looking for?|hi Sir ,A feeding machine for our pet.|
 |2|	okay sir,So what kind of pet you have?|we have a dog.|
 |3|	okay, what size do you like?|The size should be 3ft*3ft*ft.|
